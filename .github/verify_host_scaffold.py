@@ -7,7 +7,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-SOURCE_REVISION = "98f5c515602d6a5f3428cb543b7c2596f46ca887"
+SOURCE_REVISION = "1e7f6c93bb9fa88a6060b67d5cb8532861da5914"
 EXPECTED = json.loads("{\n  \"pgm_hex\": \"50350a3220310a3235350a00ff\",\n  \"ppm_hex\": \"50360a3120310a3235350a010203\",\n  \"rejected\": \"capture is incomplete\"\n}")
 
 
